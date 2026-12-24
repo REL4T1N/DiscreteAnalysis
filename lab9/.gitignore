@@ -1,0 +1,10 @@
+*.o
+*.out
+*.exe
+*.csv
+__pycache__/
+
+# Keep only the final PDF from the report directory, as in lab7/lab8.
+!/report/
+/report/*
+!/report/report.pdf

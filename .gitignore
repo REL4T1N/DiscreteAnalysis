@@ -231,3 +231,9 @@ report_pattern
 report
 tests
 tests/*
+audit_youtube
+audit_youtube/*
+5_sem_lectures
+5_sem_lectures/*
+.obsidian
+.obsidian/
